@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-label="Contribution trend. By year: 2020 8, 2021 37, 2022 0, 2023 0, 2024 0, 2025 17, 2026 2. Past year by type: Commits 1, Pull requests 0, Issues 0, Code reviews 0, New repos 1">
-<title>Contribution trend. By year: 2020 8, 2021 37, 2022 0, 2023 0, 2024 0, 2025 17, 2026 2. Past year by type: Commits 1, Pull requests 0, Issues 0, Code reviews 0, New repos 1</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="310" viewBox="0 0 1000 310" role="img" aria-label="Contribution trend. By year: 2020 8, 2021 37, 2022 0, 2023 0, 2024 0, 2025 17, 2026 2, 2027 0. Past year by type: Commits 1, Pull requests 0, Issues 0, Code reviews 0, New repos 1">
+<title>Contribution trend. By year: 2020 8, 2021 37, 2022 0, 2023 0, 2024 0, 2025 17, 2026 2, 2027 0. Past year by type: Commits 1, Pull requests 0, Issues 0, Code reviews 0, New repos 1</title>
 <style>
 text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #e6edf3; }
 .muted { fill: #9198a1; }
@@ -21,25 +21,27 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Ne
 <line x1="70" y1="110" x2="480" y2="110" stroke="#161b22"/>
 <text class="axis muted" x="60" y="114" text-anchor="end">50</text>
 <text class="axis muted" x="70" y="280" text-anchor="middle">2020</text>
-<text class="axis muted" x="138.3" y="280" text-anchor="middle">2021</text>
-<text class="axis muted" x="206.7" y="280" text-anchor="middle">2022</text>
-<text class="axis muted" x="275" y="280" text-anchor="middle">2023</text>
-<text class="axis muted" x="343.3" y="280" text-anchor="middle">2024</text>
-<text class="axis muted" x="411.7" y="280" text-anchor="middle">2025</text>
-<text class="axis muted" x="480" y="280" text-anchor="middle">2026</text>
-<path d="M70,236L138.3,149L206.7,260L275,260L343.3,260L411.7,209L480,254L480,260L70,260Z" fill="#58a6ff" opacity="0.15"/>
-<path class="line" d="M70,236L138.3,149L206.7,260L275,260L343.3,260L411.7,209L480,254" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="138.3" cy="149" r="4" fill="#58a6ff" stroke="#0d1117" stroke-width="2"/>
-<text class="val" x="138.3" y="139" text-anchor="middle">37</text>
-<circle cx="480" cy="254" r="4" fill="#58a6ff" stroke="#0d1117" stroke-width="2"/>
-<text class="val" x="480" y="244" text-anchor="middle">2</text>
+<text class="axis muted" x="128.6" y="280" text-anchor="middle">2021</text>
+<text class="axis muted" x="187.1" y="280" text-anchor="middle">2022</text>
+<text class="axis muted" x="245.7" y="280" text-anchor="middle">2023</text>
+<text class="axis muted" x="304.3" y="280" text-anchor="middle">2024</text>
+<text class="axis muted" x="362.9" y="280" text-anchor="middle">2025</text>
+<text class="axis muted" x="421.4" y="280" text-anchor="middle">2026</text>
+<text class="axis muted" x="480" y="280" text-anchor="middle">2027</text>
+<path d="M70,236L128.6,149L187.1,260L245.7,260L304.3,260L362.9,209L421.4,254L480,260L480,260L70,260Z" fill="#58a6ff" opacity="0.15"/>
+<path class="line" d="M70,236L128.6,149L187.1,260L245.7,260L304.3,260L362.9,209L421.4,254L480,260" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="128.6" cy="149" r="4" fill="#58a6ff" stroke="#0d1117" stroke-width="2"/>
+<text class="val" x="128.6" y="139" text-anchor="middle">37</text>
+<circle cx="480" cy="260" r="4" fill="#58a6ff" stroke="#0d1117" stroke-width="2"/>
+<text class="val" x="480" y="250" text-anchor="middle">0</text>
 <circle cx="70" cy="236" r="9" fill="transparent"><title>2020: 8</title></circle>
-<circle cx="138.3" cy="149" r="9" fill="transparent"><title>2021: 37</title></circle>
-<circle cx="206.7" cy="260" r="9" fill="transparent"><title>2022: 0</title></circle>
-<circle cx="275" cy="260" r="9" fill="transparent"><title>2023: 0</title></circle>
-<circle cx="343.3" cy="260" r="9" fill="transparent"><title>2024: 0</title></circle>
-<circle cx="411.7" cy="209" r="9" fill="transparent"><title>2025: 17</title></circle>
-<circle cx="480" cy="254" r="9" fill="transparent"><title>2026: 2</title></circle>
+<circle cx="128.6" cy="149" r="9" fill="transparent"><title>2021: 37</title></circle>
+<circle cx="187.1" cy="260" r="9" fill="transparent"><title>2022: 0</title></circle>
+<circle cx="245.7" cy="260" r="9" fill="transparent"><title>2023: 0</title></circle>
+<circle cx="304.3" cy="260" r="9" fill="transparent"><title>2024: 0</title></circle>
+<circle cx="362.9" cy="209" r="9" fill="transparent"><title>2025: 17</title></circle>
+<circle cx="421.4" cy="254" r="9" fill="transparent"><title>2026: 2</title></circle>
+<circle cx="480" cy="260" r="9" fill="transparent"><title>2027: 0</title></circle>
 <line x1="530" y1="66" x2="530" y2="288" stroke="#30363d"/>
 <text class="k muted" x="562" y="80">Past year, by type</text>
 <text class="row" x="562" y="109">Commits</text><path d="M678,98H874Q878,98 878,102V106Q878,110 874,110H678Z" fill="#58a6ff"/><text class="val" x="886" y="109">1</text>
